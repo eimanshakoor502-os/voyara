@@ -1,16 +1,27 @@
-# React + Vite
+# ✈️ Voyara
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Voyara is a travel discovery web app covering 195 countries, with famous cities, local food, traditional culture, live weather, a trip budget calculator and a trip request system.
 
-Currently, two official plugins are available:
+**Live demo:** https://voyara-895a7.web.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- 195 countries with search and region filters
+- Famous cities and places to visit, with details and photos
+- Local foods and traditional culture
+- Live weather and dynamic photos
+- Trip budget calculator with live currency rates
+- Login, favourites and a personal trip planner
+- Contact Us form and an admin page for trip requests
 
-## React Compiler
+## Tech Stack
+React (Vite), Tailwind CSS, Firebase, Pexels API, OpenWeatherMap API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run Locally
+```bash
+npm install
+npm run dev
+```
+Create a `.env` file with your own API keys before running.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Author
+Eiman Shakoor
